@@ -12,8 +12,13 @@ To write a Python program that calculates the **area of a circle** based on the 
 
 ## 🧾 Program
 
-Add code here
+<img width="677" height="512" alt="image" src="https://github.com/user-attachments/assets/c9f93028-ce2c-426d-8b5e-e67c9fe39af5" />
+
 
 ## Output
+<img width="685" height="232" alt="image" src="https://github.com/user-attachments/assets/2966e2a8-d753-4e8e-a410-f12876b62920" />
+
+
 
 ## Result
+Thus, the Python program to calculate the area of a circle using a class (cse) and a method (mech) was successfully written and executed.
