@@ -30,9 +30,11 @@ To write a Python program that sorts a dictionary's:
 ---
 
 ## 🧪Program
-Add Code here
+<img width="696" height="632" alt="image" src="https://github.com/user-attachments/assets/719ba2ae-6d84-491d-9b30-0267a7b80189" />
+
 
 ## Sample Output
+<img width="683" height="372" alt="image" src="https://github.com/user-attachments/assets/ef6711c1-129d-4918-8af1-c967b208e017" />
 
 ## Result
-
+Thus, the Python program to sort a dictionary alphabetically by both keys and values using sorted() and lambda was successfully written and executed.
